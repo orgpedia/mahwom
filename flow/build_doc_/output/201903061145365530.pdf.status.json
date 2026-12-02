@@ -6,7 +6,7 @@
     "sha256": "c2e024470dc9d2b0e3760cc35db2def7f8ba533eb27c6db81f8d80e806b5cbec"
   },
   "state": {
-    "last_revision": 19,
+    "last_revision": 31,
     "edits_file": "201903061145365530.pdf.edits.yml",
     "edits_hash": "",
     "steps": {},
@@ -19,30 +19,35 @@
       "budget_ocr": "df41c15ac10e858f 9ad8a85521e706b0 1",
       "gcv_page": "- - 0",
       "words": "7331db4d3b5d435b 0cee80829818bfd7 1",
-      "text_check": "f44768d1bd1f1ca1 d99e346fae2beafc 1",
-      "shapes": "- - 1",
-      "lines": "192b3b33e87e110f 6a23d76730e4b5c0 1",
-      "layout": "907faec43736f57d 3824f105d292f710 1",
-      "tables": "645a9447e1013d85 ec7e5aebf5803961 1",
-      "table_check": "29e887972978d1e3 40cbef8f5a99d0f8 1",
-      "split": "31151ce3789f374e 38e5c786be3600c9 1",
-      "roles": "cd0c1663cb224bbf 904b6116ffa3a134 1",
-      "lists": "66f6cc8b262462c4 e62780c018d99444 1",
-      "role_check": "05ce71cf8dc4b3ca 2856f698269a1d83 1",
-      "block_check": "248300381b05c865 d2e2b229d03fcde6 1",
-      "values": "150ac6f9710f7dbf 9491a2bd4f3080c0 1",
-      "issues_report": "- - 1",
-      "repeats_report": "- - 1",
-      "tables_report": "- - 1"
+      "text_check": "282ac42cd8afe87c 52dd9d3e4ca2f55d 1",
+      "shapes": "25354cb5cd61b2b8 fb0072c84152857b 1",
+      "lines": "fc2358286e12d707 7ca89778d19b767b 1",
+      "layout": "5583860d5bc76b2d 28e13efb2f07a2ea 1",
+      "tables": "a329ef3df53dc58d 4f1f863ed9420eec 1",
+      "table_check": "b651ffa46d91de72 b53e1405b19b18ba 1",
+      "split": "545790ef961ef042 f036c0171da729c8 1",
+      "roles": "cf7102f753e08f8b dabfb60f339ab122 1",
+      "lists": "0641195e2c176020 2fdec78d19e1b40d 1",
+      "role_check": "acd0a49a1f76b21a 8deddc4503af5006 1",
+      "block_check": "8c00421a27e9ab45 8deddc4503af5006 1",
+      "values": "b331a9ac96be3c25 9360b721a1ddd3af 1",
+      "issues_report": "dffff607c98ac43b - 1",
+      "repeats_report": "6566a2c5b24b5acd - 1",
+      "tables_report": "ef919a73c9064ef2 - 1"
     }
   },
   "status": "done",
   "issues": {
-    "total": 3,
+    "total": 6,
     "by_code": {
+      "core:table_rows_missing": {
+        "severity": "warning",
+        "count": 2,
+        "step": "table_check"
+      },
       "core:table_total": {
         "severity": "warning",
-        "count": 3,
+        "count": 4,
         "step": "table_check"
       }
     }
@@ -61,22 +66,22 @@
     "lines": {
       "task": "ruled_lines",
       "version": "1",
-      "config_hash": "4f706b173995149c"
+      "config_hash": "8e98afcc6ccfb907"
     },
     "layout": {
       "task": "pdftable_finder",
       "version": "4",
-      "config_hash": "73a5da94cb815e43"
+      "config_hash": "340226968acbc351"
     },
     "tables": {
       "task": "pdftable_cells",
       "version": "4",
-      "config_hash": "351dc1f0d6ff199b"
+      "config_hash": "45d4351484c281d2"
     },
     "table_check": {
       "task": "ruled_table_check",
       "version": "1",
-      "config_hash": "49d9164e34fe06f1"
+      "config_hash": "77b024489bab893f"
     },
     "split": {
       "task": "section_splitter",
@@ -86,7 +91,7 @@
     "roles": {
       "task": "pattern_tagger",
       "version": "1",
-      "config_hash": "7ce709ab0af60652"
+      "config_hash": "a484fb4a13a78870"
     },
     "lists": {
       "task": "list_finder",
@@ -127,15 +132,21 @@
       "task": "pick",
       "version": "1",
       "config_hash": "9b85476aebb911e4"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
     }
   },
   "output": {
     "path": "../../export/build_doc_/201903061145365530.pdf.govdoc.json.zst",
-    "sha256": "47a710041d2e7b1e05144911376694ba1644021b10a57321de63133dfb6ac086",
-    "size": 32658,
-    "revision": 19
+    "sha256": "5bcae077e9504ce92f1b079a5e3c5463fd9a4b19b31d0d649ce55dd3fa6a3357",
+    "size": 87171,
+    "revision": 31
   },
   "pages": 5,
   "image_pages": 0,
-  "fingerprint_applies": "4f093582ffd9ba6a"
+  "fingerprint_applies": "4f093582ffd9ba6a",
+  "fingerprint": "b303dd9655ee6675"
 }

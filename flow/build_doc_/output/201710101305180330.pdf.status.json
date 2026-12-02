@@ -6,7 +6,7 @@
     "sha256": "04adfe38e2f780eb23b8649b8befe11416fbfb61724ecd327147649996b96e9f"
   },
   "state": {
-    "last_revision": 19,
+    "last_revision": 31,
     "edits_file": "201710101305180330.pdf.edits.yml",
     "edits_hash": "",
     "steps": {},
@@ -19,31 +19,36 @@
       "budget_ocr": "1c1c80f752363a5a 56e68dbc1c2c39ce 1",
       "gcv_page": "- - 0",
       "words": "9182c562c8ed9d47 f4e33f143d590101 1",
-      "text_check": "6715e4aeeacec4ed 4217766a18ec6d8e 1",
-      "shapes": "- - 1",
-      "lines": "0ca2919ef103dbf5 af34bd7e47a4882d 1",
-      "layout": "3941c8068cb3b3f1 24a142fa41507404 1",
-      "tables": "0994a31c66b7bacc 16512b21b6f96617 1",
-      "table_check": "df080c7917cef354 544fbd83a2b889e3 1",
-      "split": "95439184785b1802 9335d513c78a24e4 1",
-      "roles": "2a7970a16d8002a2 2c4446d5801d9aca 1",
-      "lists": "eff7c4b547924a66 b995dfe0460655b9 1",
-      "role_check": "483e28da81f1cfaa b6868313940035cd 1",
-      "block_check": "74db3f1da916f391 871b4f86f4c88a9a 1",
-      "values": "16f3c1798800d82b c1285cd4db37353c 1",
-      "issues_report": "- - 1",
-      "repeats_report": "- - 1",
-      "tables_report": "- - 1"
+      "text_check": "b766598ef59ce5ef e0c24fee0e370664 1",
+      "shapes": "e2d61ee5995cb800 8759deece86a8aba 1",
+      "lines": "0d569998907cf82e ef34ebb9b8f7d12f 1",
+      "layout": "b67aaae5f52ad08c 5ba590d092b1f1b8 1",
+      "tables": "e6e05d31da9e481a 604c64fa8cb389fe 1",
+      "table_check": "e1f36d344b666630 ac19d6d26e2a14ab 1",
+      "split": "95636d2209a84759 6140c15e8cd2e474 1",
+      "roles": "7eeddb6128f9fbab 57f6a56b1741cc83 1",
+      "lists": "28ebe9f5b9b597f5 e16de24c03374a33 1",
+      "role_check": "48de26812f2f5c4d 2b9e87eecc9483e6 1",
+      "block_check": "c901923f9471c6e6 0b42df154262cba8 1",
+      "values": "3a7e9842790cafb0 b1c930f1642e2da6 1",
+      "issues_report": "70f5ed84f733777c - 1",
+      "repeats_report": "389472a3f4221dd8 - 1",
+      "tables_report": "b88ac52c832a8ff6 - 1"
     }
   },
   "status": "done",
   "issues": {
-    "total": 1,
+    "total": 3,
     "by_code": {
       "core:block_unfinished": {
         "severity": "info",
-        "count": 1,
+        "count": 2,
         "step": "block_check"
+      },
+      "core:section_inferred": {
+        "severity": "info",
+        "count": 1,
+        "step": "role_check"
       }
     }
   },
@@ -61,22 +66,22 @@
     "lines": {
       "task": "ruled_lines",
       "version": "1",
-      "config_hash": "4f706b173995149c"
+      "config_hash": "8e98afcc6ccfb907"
     },
     "layout": {
       "task": "pdftable_finder",
       "version": "4",
-      "config_hash": "73a5da94cb815e43"
+      "config_hash": "340226968acbc351"
     },
     "tables": {
       "task": "pdftable_cells",
       "version": "4",
-      "config_hash": "351dc1f0d6ff199b"
+      "config_hash": "45d4351484c281d2"
     },
     "table_check": {
       "task": "ruled_table_check",
       "version": "1",
-      "config_hash": "49d9164e34fe06f1"
+      "config_hash": "77b024489bab893f"
     },
     "split": {
       "task": "section_splitter",
@@ -86,7 +91,7 @@
     "roles": {
       "task": "pattern_tagger",
       "version": "1",
-      "config_hash": "7ce709ab0af60652"
+      "config_hash": "a484fb4a13a78870"
     },
     "lists": {
       "task": "list_finder",
@@ -127,15 +132,21 @@
       "task": "pick",
       "version": "1",
       "config_hash": "9b85476aebb911e4"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
     }
   },
   "output": {
     "path": "../../export/build_doc_/201710101305180330.pdf.govdoc.json.zst",
-    "sha256": "d8f1e3b165ae40edc62090516be244f35f60ddcaf7fac0bf8ff7b9d289fb7b48",
-    "size": 23600,
-    "revision": 19
+    "sha256": "7848706326966f52572f6d065a3d3f3cbedca6bc680263d972286d8af94489f6",
+    "size": 28181,
+    "revision": 31
   },
   "pages": 3,
   "image_pages": 0,
-  "fingerprint_applies": "4f093582ffd9ba6a"
+  "fingerprint_applies": "4f093582ffd9ba6a",
+  "fingerprint": "b303dd9655ee6675"
 }
